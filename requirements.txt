@@ -1,5 +1,5 @@
-Required dependencies for the project are listed below:
-- streamlit
-- scikit-learn
-- joblib
-- pandas
+streamlit
+scikit-learn
+joblib
+pandas
+numpy
